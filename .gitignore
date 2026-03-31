@@ -1,0 +1,23 @@
+# Database
+*.db
+*.db-journal
+
+# Logs
+*.log
+system.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.conda/
+.env
+
+# Workspace data
+.gemini/
+.agent/
+.agents/
+.DS_Store
+*.bat
